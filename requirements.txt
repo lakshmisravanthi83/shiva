@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+groq
+chromadb
+pyjwt
+bcrypt
+pyspellchecker
+langchain-text-splitters
+pypdf
+python-pptx
+python-docx
